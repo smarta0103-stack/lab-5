@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Резюме | Сенишин Марта</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .internal-accent {
+      color: #d35400;
+      font-weight: 600;
+      font-style: italic;
+    }
+    body.night-theme .internal-accent {
+      color: #fb923c;
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <header id="main-header">
+      <div>
+        <h1>Marta Senyshyn</h1>
+        <p style="color: #e0e7ff; margin-top: 6px;">Cybersecurity Student / Frontend Beginner • Lviv, Ukraine</p>
+      </div>
+      <button id="theme-toggle" class="theme-btn" type="button">Нічна тема</button>
+    </header>
+
+    <main class="content-card">
+      <h2>Коротко про себе</h2>
+      <p class="internal-accent">
+        Студентка 2-го курсу спеціальності «Кібербезпека» НУ «Львівська політехніка».
+      </p>
+      <p>
+        Опановую базові вебтехнології, вивчаю JavaScript, React та Tailwind CSS для створення захищених і сучасних користувацьких інтерфейсів.
+      </p>
+    </main>
+
+    <section class="content-card">
+      <h2>Технічні навички</h2>
+      <div class="skills-list">
+        <span class="skill-tag">JavaScript (ES6+)</span>
+        <span class="skill-tag">React.js</span>
+        <span class="skill-tag">HTML5 &amp; CSS3</span>
+        <span class="skill-tag">Tailwind CSS</span>
+        <span class="skill-tag">Git &amp; GitHub</span>
+        <span class="skill-tag">Network Security Basics</span>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>Відгуки попередніх роботодавців (Варіант 20)</h2>
+      <div id="comments" class="comments-grid"></div>
+    </section>
+
+    <footer class="content-card footer-box">
+      <p><strong>Системна інформація (localStorage):</strong></p>
+      <p id="sys_info"></p>
+    </footer>
+  </div>
+
+  <!-- Модальне вікно зворотного зв'язку -->
+  <div id="feedback-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-top">
+        <h2>Зворотний зв'язок</h2>
+        <button id="close-modal" class="close-btn" type="button">&times;</button>
+      </div>
+      <form action="https://formspree.io/f/mgaywazv" method="POST" class="modal-form">
+        <label>Ім'я <input type="text" name="name" placeholder="Введіть ім'я" required></label>
+        <label>Email <input type="email" name="email" placeholder="example@gmail.com" required></label>
+        <label>Телефон <input type="tel" name="phone" placeholder="+380..." required></label>
+        <label>Повідомлення <textarea name="message" rows="4" placeholder="Текст повідомлення..." required></textarea></label>
+        <button type="submit" class="btn">Надіслати</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
